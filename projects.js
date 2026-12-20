@@ -41,7 +41,7 @@ const projects = [
   },
   { slug: "project-five", title: "TheDailyGrind", desc: "A Game full of Microgames, Won Spring 2026 Cougar Game Jam", tags: ["Godot", "GDScript" ,"2D", "Audio Design"],
     body: ["This project won the 2026 Fall Cougar Game Jam. It's a game full of simple micro games you complete to explore a college student's daily routine."
-      ,"I did all the programming and audio for the game. I focused on making a modular and scalable design that could be worked on for future development"],
+      ,"I did all the programming and audio for the game. I focused on making a modular and scalable design that could be worked on for future development. Playable at: https://bradicuskapro.itch.io/thedailygrind"],
     media: [
       { type: "image", src: "assets/photos/DailyGrindIcon.png",},
       { type: "video", src: "assets/videos/DailyGrindGameplay.mp4", caption: "Gameplay of 1st Day" },
@@ -49,7 +49,7 @@ const projects = [
    },
   { slug: "project-six", title: "JustFishin'", desc: "Quick Fishing Minigame", tags: ["Godot","GDScript","Shaders"],
     body: ["A quick fishing minigame I developed to recreate Stardew Valley's fishing mechanic that can be played in browser"
-        ,"Currently a work in progress, the main goal is to make interesting shaders and new effects to the pixel art."],
+        ,"Currently a work in progress, the main goal is to make interesting shaders and new effects with pixel art."],
     media: [
       { type: "video", src: "assets/videos/JustFishinGameplay.mp4", wide: true},
     ]
